@@ -1,0 +1,154 @@
+OrderID,OrderDate,CustomerID,CustomerName,Region,ProductID,ProductName,Category,Quantity,UnitPrice,Discount,OrderStatus,PaymentMethod
+ORD-1000,2026-01-29,CUST-105,INITECH LLC,South,PROD-015,Bookshelf 5-Tier,Furniture,0.0,119.99,,Delivered,PayPal
+ORD-1001,,CUST-101,Acme Corporation,West,PROD-011,Ergonomic Desk Chair,Furniture,3.0,189.99,0.05,Delivered,Bank Transfer
+ORD-1002,2026-01-27,CUST-107,hooli inc,East,PROD-005,Monitor 27-inch,Electronics,7.0,$299.99,0.25,Cancelled,Bank Transfer
+ORD-1003,05/28/2026,CUST-102,,South,PROD-001,Laptop,Electronics,8.0,899.99,0.1,Pending,PayPal
+ORD-1004,2026-03-10,CUST-110,Veidt Enterprises,South,PROD-010,Stapler Heavy Duty,Office Supplies,6.0,12.5,0.05,Delivered,Bank Transfer
+ORD-1005,2026/04/13,CUST-102,STARK INDUSTRIES,East,PROD-009,Paper Shredder,Office Supplies,3.0,79.99,0.1,Cancelled,Cash
+ORD-1006,INVALID_DATE_TEXT,CUST-106,UMBRELLA CORP,South,PROD-001,Laptop,Electronics,3.0,899.99,0.0,Pending,Cash
+ORD-1007,,CUST-105,Initech LLC,North,PROD-005,Monitor 27-inch,Electronics,6.0,-299.99,0.15,Delivered,Bank Transfer
+ORD-1008,05/09/2026,CUST-109,Soylent Corp,East,PROD-012,Standing Desk,Furniture,3.0,349.99,0.2,Delivered,Bank Transfer
+ORD-1009,2026-05-06,CUST-102,Stark Industries,East,PROD-001,Laptop,Electronics,0.0,899.99,10%,Cancelled,PayPal
+ORD-1010,INVALID_DATE_TEXT,CUST-109,SOYLENT CORP,West,PROD-012,Standing Desk,Furniture,7.0,349.99,0.15,Cancelled,Cash
+ORD-1011,01/31/2026,CUST-104,globex corp,North,PROD-001,Laptop,Electronics,-1.0,899.99,0.3,Pending,Credit Card
+ORD-1012,05/12/2026,CUST-105,Initech LLC,South,PROD-015,Bookshelf 5-Tier,Furniture,4.0,119.99,0.05,Delivered,Credit Card
+ORD-1013,2026/04/21,CUST-107,Hooli Inc,North,PROD-014,LED Desk Lamp,furniture,2.0,34.99,0.15,Delivered,Cash
+ORD-1014,2026/02/16,CUST-108,TYRELL SYSTEMS,North,PROD-015,Bookshelf 5-Tier,furniture,2.0,119.99,0.05,Pending,Cash
+ORD-1015,05/04/2026,CUST-107,Hooli Inc,South,PROD-009,Paper Shredder,Office Supplies,9.0,79.99,0.05,Pending,PayPal
+ORD-1016,,CUST-109,soylent corp,E.,PROD-015,Bookshelf 5-Tier,Furniture,9.0,-119.99,0.2,Delivered,PayPal
+ORD-1017,2026-04-14,CUST-110,VEIDT ENTERPRISES,North,PROD-010,Stapler Heavy Duty,Office Supplies,5.0,12.5,0.05,Pending,Cash
+ORD-1018,2026/02/03,CUST-108,Tyrell Systems,,PROD-011,Ergonomic Desk Chair,Furniture,-2.0,189.99,-0.05,Pending,Credit Card
+ORD-1019,2026/03/04,CUST-105,INITECH LLC,East,PROD-015,Bookshelf 5-Tier,Furniture,2.0,119.99,-0.05,Delivered,Credit Card
+ORD-1020,05/22/2026,CUST-105,Initech LLC,South,PROD-003,Noise Cancelling Headphones,Electronics,5.0,149.99,0.0,Cancelled,Cash
+ORD-1021,2026-03-12,CUST-101,Acme Corporation,South,PROD-009,Paper Shredder,Office Supplies,7.0,79.99,-0.05,Cancelled,PayPal
+ORD-1022,2026-05-20,CUST-106,Umbrella Corp,South,PROD-001,Laptop,Electronics,4.0,899.99,0.1,Cancelled,Cash
+ORD-1023,02/09/2026,CUST-103,Wayne Enterprises,South,PROD-003,Noise Cancelling Headphones,Electronics,7.0,149.99,0.3,Delivered,Bank Transfer
+ORD-1024,2026-02-10,CUST-107,Hooli Inc,West,PROD-007,Gel Pens 10-Pack,Office Supplies,4.0,8.5,0.0,Pending,Bank Transfer
+ORD-1025,INVALID_DATE_TEXT,CUST-109,Soylent Corp,north,PROD-008,Desk Organizer,Office Supplies,-5.0,19.99,0.1,Pending,Credit Card
+ORD-1026,,CUST-104,Globex Corp,,PROD-012,Standing Desk,Furniture,2.0,349.99,0.2,Pending,Credit Card
+ORD-1027,,CUST-105,Initech LLC,East,PROD-007,Gel Pens 10-Pack,Office Supplies,7.0,8.5,0.2,Cancelled,Bank Transfer
+ORD-1028,,CUST-101,Acme Corporation,South,PROD-013,Filing Cabinet,Furniture,8.0,89.99,0.3,Cancelled,PayPal
+ORD-1029,2026/01/22,CUST-109,Soylent Corp,E.,PROD-002,Wireless Mouse,Electronics,3.0,,0.15,Cancelled,Credit Card
+ORD-1030,INVALID_DATE_TEXT,CUST-110,VEIDT ENTERPRISES,West,PROD-001,Laptop,electronics,2.0,899.99,0.3,Cancelled,Cash
+ORD-1031,,CUST-104,Globex Corp,North,PROD-010,Stapler Heavy Duty,Office Supplies,8.0,12.5,0.2,Pending,Cash
+ORD-1032,INVALID_DATE_TEXT,CUST-108,Tyrell Systems,South,PROD-010,Stapler Heavy Duty,Office Supplies,4.0,12.5,10%,Pending,PayPal
+ORD-1033,2026/03/11,CUST-106,Umbrella Corp,north,PROD-002,Wireless Mouse,Electronics,2.0,25.5,0.15,Pending,Credit Card
+ORD-1034,INVALID_DATE_TEXT,CUST-107,Hooli Inc,North,PROD-011,Ergonomic Desk Chair,Furniture,5.0,189.99,0.3,Pending,PayPal
+ORD-1035,05/05/2026,CUST-105,Initech LLC,North,PROD-014,LED Desk Lamp,Furniture,8.0,34.99,0.2,Delivered,Cash
+ORD-1036,2026-05-25,CUST-102,Stark Industries,South,PROD-004,Keyboard,electronics,8.0,45.0,0.15,Pending,Cash
+ORD-1037,2026-03-06,CUST-108,,North,PROD-006,Notebook Classic,Office Supplies,1.0,5.99,0.05,Delivered,PayPal
+ORD-1038,03/03/2026,CUST-108,Tyrell Systems,South,PROD-007,Gel Pens 10-Pack,Office Supplies,2.0,8.5,0.1,Delivered,Credit Card
+ORD-1039,,CUST-107,Hooli Inc,S.,PROD-012,Standing Desk,Furniture,0.0,349.99,0.2,Delivered,Credit Card
+ORD-1040,,CUST-107,Hooli Inc,North,PROD-009,Paper Shredder,office supplies,2.0,79.99,0.3,Pending,PayPal
+ORD-1041,04/22/2026,CUST-109,Soylent Corp,East,PROD-014,LED Desk Lamp,Furniture,10.0,34.99,0.3,Delivered,Bank Transfer
+ORD-1042,04/26/2026,CUST-108,Tyrell Systems,West,PROD-007,Gel Pens 10-Pack,Office Supplies,6.0,8.5,0.2,Cancelled,Bank Transfer
+ORD-1043,2026-05-23,CUST-109,Soylent Corp,North,PROD-007,Gel Pens 10-Pack,Office Supplies,8.0,8.5,,Pending,PayPal
+ORD-1044,04/14/2026,CUST-105,Initech LLC,East,PROD-015,Bookshelf 5-Tier,Furniture,8.0,119.99,0.0,Cancelled,PayPal
+ORD-1045,2026-03-22,CUST-109,Soylent Corp,South,PROD-015,Bookshelf 5-Tier,Furniture,9.0,119.99,0.3,Delivered,Bank Transfer
+ORD-1046,2026/02/28,CUST-103,Wayne Enterprises,South,PROD-002,Wireless Mouse,Electronics,8.0,-25.5,,Pending,Cash
+ORD-1047,INVALID_DATE_TEXT,CUST-106,UMBRELLA CORP,North,PROD-006,Notebook Classic,office supplies,2.0,5.99,0.05,Delivered,Bank Transfer
+ORD-1048,01/22/2026,CUST-102,Stark Industries,West,PROD-015,Bookshelf 5-Tier,Furniture,8.0,119.99,0.15,Pending,Credit Card
+ORD-1049,01/26/2026,CUST-104,Globex Corp,North,PROD-002,Wireless Mouse,Electronics,,25.5,0.1,Delivered,PayPal
+ORD-1050,2026/03/15,CUST-108,tyrell systems,South,PROD-012,Standing Desk,Furniture,9.0,349.99,-0.05,Pending,PayPal
+ORD-1051,2026-01-19,CUST-103,Wayne Enterprises,East,PROD-009,Paper Shredder,Office Supplies,9.0,79.99,0.2,Delivered,Cash
+ORD-1052,,CUST-105,,South,PROD-011,Ergonomic Desk Chair,Furniture,5.0,189.99,0.05,Pending,Cash
+ORD-1053,03/13/2026,CUST-110,Veidt Enterprises,West,PROD-008,Desk Organizer,Office Supplies,2.0,19.99,0.25,Pending,Bank Transfer
+ORD-1054,,CUST-101,Acme Corporation,East,PROD-004,Keyboard,Electronics,1.0,45.0,0.15,Delivered,PayPal
+ORD-1055,2026/05/13,CUST-110,Veidt Enterprises,West,PROD-002,Wireless Mouse,Electronics,8.0,25.5,0.0,Cancelled,PayPal
+ORD-1056,2026/02/10,CUST-109,,W.,PROD-001,Laptop,Electronics,3.0,899.99,0.2,Cancelled,Bank Transfer
+ORD-1057,INVALID_DATE_TEXT,CUST-108,TYRELL SYSTEMS,South,PROD-012,Standing Desk,Furniture,5.0,349.99,0.1,Cancelled,Bank Transfer
+ORD-1058,2026/01/01,CUST-105,Initech LLC,West,PROD-008,Desk Organizer,Office Supplies,9.0,19.99,0.3,Delivered,PayPal
+ORD-1059,INVALID_DATE_TEXT,CUST-104,Globex Corp,,PROD-014,LED Desk Lamp,Furniture,3.0,34.99,,Cancelled,Bank Transfer
+ORD-1060,INVALID_DATE_TEXT,CUST-102,Stark Industries,,PROD-002,Wireless Mouse,Electronics,-3.0,25.5,0.25,Delivered,Bank Transfer
+ORD-1061,INVALID_DATE_TEXT,CUST-106,Umbrella Corp,West,PROD-002,Wireless Mouse,Electronics,5.0,25.5,0.15,Delivered,Credit Card
+ORD-1062,04/24/2026,CUST-105,Initech LLC,North,PROD-003,Noise Cancelling Headphones,Electronics,4.0,149.99,0.3,Delivered,PayPal
+ORD-1063,2026-02-14,CUST-110,Veidt Enterprises,South,PROD-014,LED Desk Lamp,furniture,8.0,34.99,,Pending,Bank Transfer
+ORD-1064,05/20/2026,CUST-102,Stark Industries,East,PROD-009,Paper Shredder,Office Supplies,8.0,79.99,0.15,Pending,Credit Card
+ORD-1065,INVALID_DATE_TEXT,CUST-110,Veidt Enterprises,East,PROD-009,Paper Shredder,office supplies,10.0,79.99,0.0,Cancelled,Cash
+ORD-1066,03/15/2026,CUST-110,Veidt Enterprises,South,PROD-012,Standing Desk,Furniture,1.0,349.99,0.2,Pending,PayPal
+ORD-1067,2026/01/24,CUST-106,Umbrella Corp,South,PROD-013,Filing Cabinet,Furniture,5.0,89.99,0.3,Pending,Bank Transfer
+ORD-1068,2026-03-28,CUST-108,Tyrell Systems,South,PROD-004,Keyboard,Electronics,9.0,45.0,0.0,Pending,Credit Card
+ORD-1069,2026/04/27,CUST-105,Initech LLC,east,PROD-005,Monitor 27-inch,Electronics,9.0,299.99,0.25,Delivered,Cash
+ORD-1070,INVALID_DATE_TEXT,CUST-102,stark industries,North,PROD-007,Gel Pens 10-Pack,office supplies,3.0,8.5,0.25,Cancelled,Cash
+ORD-1071,05/31/2026,CUST-107,Hooli Inc,West,PROD-008,Desk Organizer,office supplies,8.0,19.99,0.0,Cancelled,Bank Transfer
+ORD-1072,2026/05/20,CUST-101,Acme Corporation,South,PROD-007,Gel Pens 10-Pack,office supplies,10.0,8.5,10%,Pending,PayPal
+ORD-1073,,CUST-104,globex corp,South,PROD-002,Wireless Mouse,Electronics,10.0,,0.05,Delivered,Bank Transfer
+ORD-1074,2026-02-14,CUST-101,acme corporation,East,PROD-001,Laptop,Electronics,1.0,899.99,0.0,Cancelled,Credit Card
+ORD-1075,INVALID_DATE_TEXT,CUST-106,Umbrella Corp,North,PROD-001,Laptop,Electronics,9.0,899.99,0.0,Delivered,Cash
+ORD-1076,INVALID_DATE_TEXT,CUST-102,Stark Industries,W.,PROD-002,Wireless Mouse,Electronics,-3.0,25.5,0.25,Pending,Cash
+ORD-1077,2026/05/16,CUST-108,Tyrell Systems,W.,PROD-015,Bookshelf 5-Tier,furniture,4.0,119.99,0.15,Pending,Cash
+ORD-1078,INVALID_DATE_TEXT,CUST-102,Stark Industries,East,PROD-009,Paper Shredder,Office Supplies,-1.0,-79.99,10%,Cancelled,Bank Transfer
+ORD-1079,,CUST-101,Acme Corporation,East,PROD-009,Paper Shredder,Office Supplies,1.0,79.99,0.1,Delivered,PayPal
+ORD-1080,INVALID_DATE_TEXT,CUST-104,Globex Corp,East,PROD-008,Desk Organizer,office supplies,7.0,19.99,0.3,Cancelled,Credit Card
+ORD-1081,2026-03-10,CUST-103,Wayne Enterprises,East,PROD-007,Gel Pens 10-Pack,office supplies,7.0,$8.50,0.0,Delivered,PayPal
+ORD-1082,INVALID_DATE_TEXT,CUST-108,Tyrell Systems,East,PROD-010,Stapler Heavy Duty,Office Supplies,1.0,12.5,0.0,Cancelled,Credit Card
+ORD-1083,INVALID_DATE_TEXT,CUST-107,Hooli Inc,West,PROD-001,Laptop,Electronics,2.0,899.99,0.15,Cancelled,Bank Transfer
+ORD-1084,01/12/2026,CUST-107,Hooli Inc,,PROD-007,Gel Pens 10-Pack,Office Supplies,5.0,8.5,,Cancelled,Cash
+ORD-1085,02/14/2026,CUST-107,Hooli Inc,South,PROD-011,Ergonomic Desk Chair,Furniture,1.0,189.99,0.0,Pending,Cash
+ORD-1086,INVALID_DATE_TEXT,CUST-107,Hooli Inc,,PROD-010,Stapler Heavy Duty,Office Supplies,6.0,-12.5,0.05,Pending,Cash
+ORD-1087,2026-05-15,CUST-107,Hooli Inc,East,PROD-001,Laptop,electronics,4.0,899.99,0.25,Cancelled,PayPal
+ORD-1088,2026-03-02,CUST-103,Wayne Enterprises,South,PROD-014,LED Desk Lamp,furniture,10.0,34.99,0.2,Cancelled,Bank Transfer
+ORD-1089,03/22/2026,CUST-108,tyrell systems,West,PROD-008,Desk Organizer,Office Supplies,5.0,19.99,,Pending,Bank Transfer
+ORD-1090,2026-01-20,CUST-110,Veidt Enterprises,West,PROD-011,Ergonomic Desk Chair,Furniture,10.0,189.99,0.15,Cancelled,PayPal
+ORD-1091,INVALID_DATE_TEXT,CUST-102,Stark Industries,East,PROD-002,Wireless Mouse,Electronics,-4.0,25.5,0.2,Delivered,Bank Transfer
+ORD-1092,2026/04/06,CUST-107,Hooli Inc,East,PROD-003,Noise Cancelling Headphones,Electronics,-1.0,149.99,0.1,Cancelled,PayPal
+ORD-1093,2026-03-27,CUST-110,Veidt Enterprises,East,PROD-014,LED Desk Lamp,Furniture,2.0,34.99,0.3,Pending,PayPal
+ORD-1094,2026-05-15,CUST-107,Hooli Inc,North,PROD-003,Noise Cancelling Headphones,Electronics,8.0,149.99,0.05,Delivered,Bank Transfer
+ORD-1095,,CUST-109,Soylent Corp,North,PROD-014,LED Desk Lamp,furniture,3.0,34.99,0.3,Delivered,Cash
+ORD-1096,INVALID_DATE_TEXT,CUST-106,Umbrella Corp,South,PROD-014,LED Desk Lamp,Furniture,4.0,34.99,0.15,Delivered,Bank Transfer
+ORD-1097,INVALID_DATE_TEXT,CUST-108,Tyrell Systems,West,PROD-007,Gel Pens 10-Pack,Office Supplies,3.0,8.5,10%,Pending,Bank Transfer
+ORD-1098,2026-05-22,CUST-109,Soylent Corp,E.,PROD-005,Monitor 27-inch,Electronics,7.0,-299.99,0.3,Pending,Bank Transfer
+ORD-1099,INVALID_DATE_TEXT,CUST-101,Acme Corporation,East,PROD-001,Laptop,Electronics,2.0,899.99,0.3,Delivered,PayPal
+ORD-1100,2026/01/10,CUST-108,Tyrell Systems,South,PROD-006,Notebook Classic,Office Supplies,1.0,5.99,0.2,Cancelled,Cash
+ORD-1101,2026/01/29,CUST-104,Globex Corp,North,PROD-014,LED Desk Lamp,Furniture,-4.0,34.99,,Cancelled,PayPal
+ORD-1102,2026/02/06,CUST-107,,East,PROD-006,Notebook Classic,Office Supplies,6.0,$5.99,0.2,Cancelled,Credit Card
+ORD-1103,INVALID_DATE_TEXT,CUST-101,Acme Corporation,East,PROD-001,Laptop,Electronics,2.0,899.99,0.1,Delivered,Credit Card
+ORD-1104,,CUST-106,Umbrella Corp,South,PROD-014,LED Desk Lamp,Furniture,3.0,$34.99,0.15,Delivered,Bank Transfer
+ORD-1105,2026-02-21,CUST-104,Globex Corp,East,PROD-015,Bookshelf 5-Tier,Furniture,1.0,119.99,0.1,Delivered,Bank Transfer
+ORD-1106,2026-03-11,CUST-106,Umbrella Corp,West,PROD-007,Gel Pens 10-Pack,Office Supplies,8.0,8.5,0.1,Delivered,Cash
+ORD-1107,INVALID_DATE_TEXT,CUST-110,Veidt Enterprises,South,PROD-008,Desk Organizer,office supplies,5.0,19.99,0.05,Cancelled,Cash
+ORD-1108,INVALID_DATE_TEXT,CUST-101,Acme Corporation,East,PROD-006,Notebook Classic,Office Supplies,-4.0,5.99,0.25,Delivered,Credit Card
+ORD-1109,,CUST-108,,North,PROD-014,LED Desk Lamp,Furniture,1.0,34.99,0.1,Pending,Cash
+ORD-1110,,CUST-103,Wayne Enterprises,West,PROD-006,Notebook Classic,Office Supplies,,5.99,0.2,Delivered,Bank Transfer
+ORD-1111,INVALID_DATE_TEXT,CUST-104,Globex Corp,East,PROD-007,Gel Pens 10-Pack,Office Supplies,8.0,8.5,0.0,Cancelled,Bank Transfer
+ORD-1112,2026-03-30,CUST-109,Soylent Corp,East,PROD-012,Standing Desk,Furniture,9.0,349.99,0.3,Delivered,PayPal
+ORD-1113,2026-05-07,CUST-106,Umbrella Corp,East,PROD-011,Ergonomic Desk Chair,furniture,-4.0,189.99,0.2,Pending,Cash
+ORD-1114,2026-05-28,CUST-103,Wayne Enterprises,North,PROD-012,Standing Desk,Furniture,9.0,349.99,0.05,Pending,Credit Card
+ORD-1115,,CUST-103,Wayne Enterprises,South,PROD-015,Bookshelf 5-Tier,Furniture,2.0,119.99,0.2,Pending,PayPal
+ORD-1116,,CUST-109,soylent corp,South,PROD-015,Bookshelf 5-Tier,Furniture,10.0,119.99,0.0,Delivered,Credit Card
+ORD-1117,,CUST-105,Initech LLC,West,PROD-005,Monitor 27-inch,Electronics,5.0,299.99,0.25,Pending,Bank Transfer
+ORD-1118,2026-04-27,CUST-101,ACME CORPORATION,West,PROD-002,Wireless Mouse,Electronics,6.0,25.5,0.15,Delivered,Bank Transfer
+ORD-1119,,CUST-102,Stark Industries,west,PROD-006,Notebook Classic,Office Supplies,-4.0,5.99,0.3,Delivered,Bank Transfer
+ORD-1120,2026/05/28,CUST-104,Globex Corp,West,PROD-008,Desk Organizer,Office Supplies,2.0,19.99,0.05,Delivered,Bank Transfer
+ORD-1121,2026-01-13,CUST-105,Initech LLC,West,PROD-004,Keyboard,Electronics,5.0,45.0,0.1,Delivered,Cash
+ORD-1122,,CUST-109,SOYLENT CORP,E.,PROD-015,Bookshelf 5-Tier,Furniture,10.0,119.99,-0.05,Delivered,Cash
+ORD-1123,2026/04/06,CUST-109,Soylent Corp,South,PROD-011,Ergonomic Desk Chair,Furniture,-2.0,189.99,0.2,Pending,PayPal
+ORD-1124,05/12/2026,CUST-106,Umbrella Corp,East,PROD-013,Filing Cabinet,Furniture,9.0,89.99,0.25,Cancelled,Bank Transfer
+ORD-1125,2026-05-02,CUST-106,Umbrella Corp,North,PROD-011,Ergonomic Desk Chair,Furniture,5.0,189.99,0.3,Cancelled,PayPal
+ORD-1126,,CUST-108,TYRELL SYSTEMS,west,PROD-015,Bookshelf 5-Tier,Furniture,2.0,119.99,0.15,Delivered,Cash
+ORD-1127,INVALID_DATE_TEXT,CUST-109,Soylent Corp,West,PROD-012,Standing Desk,Furniture,9.0,349.99,0.2,Pending,Bank Transfer
+ORD-1128,INVALID_DATE_TEXT,CUST-109,Soylent Corp,East,PROD-013,Filing Cabinet,Furniture,4.0,89.99,0.1,Delivered,Bank Transfer
+ORD-1129,03/15/2026,CUST-108,Tyrell Systems,East,PROD-011,Ergonomic Desk Chair,Furniture,9.0,189.99,0.3,Pending,PayPal
+ORD-1130,2026-03-16,CUST-105,Initech LLC,North,PROD-009,Paper Shredder,Office Supplies,9.0,79.99,0.1,Delivered,Credit Card
+ORD-1131,05/31/2026,CUST-104,globex corp,South,PROD-003,Noise Cancelling Headphones,electronics,2.0,149.99,-0.05,Cancelled,PayPal
+ORD-1132,INVALID_DATE_TEXT,CUST-108,Tyrell Systems,East,PROD-011,Ergonomic Desk Chair,furniture,4.0,189.99,0.0,Delivered,Cash
+ORD-1133,2026-02-15,CUST-107,Hooli Inc,South,PROD-006,Notebook Classic,Office Supplies,10.0,-5.99,0.1,Pending,Cash
+ORD-1134,,CUST-108,Tyrell Systems,North,PROD-013,Filing Cabinet,Furniture,1.0,89.99,0.2,Cancelled,PayPal
+ORD-1135,,CUST-107,Hooli Inc,E.,PROD-012,Standing Desk,furniture,4.0,,0.15,Pending,Bank Transfer
+ORD-1136,,CUST-110,,East,PROD-004,Keyboard,Electronics,7.0,45.0,0.25,Pending,Credit Card
+ORD-1137,2026/03/17,CUST-110,VEIDT ENTERPRISES,South,PROD-010,Stapler Heavy Duty,Office Supplies,9.0,12.5,0.3,Cancelled,PayPal
+ORD-1138,,CUST-102,Stark Industries,E.,PROD-015,Bookshelf 5-Tier,furniture,4.0,119.99,-0.05,Pending,Cash
+ORD-1139,01/30/2026,CUST-110,Veidt Enterprises,West,PROD-009,Paper Shredder,office supplies,1.0,79.99,0.1,Cancelled,Credit Card
+ORD-1140,2026/04/12,CUST-101,Acme Corporation,,PROD-010,Stapler Heavy Duty,Office Supplies,2.0,12.5,0.1,Pending,PayPal
+ORD-1141,INVALID_DATE_TEXT,CUST-106,Umbrella Corp,West,PROD-010,Stapler Heavy Duty,Office Supplies,6.0,-12.5,0.15,Cancelled,PayPal
+ORD-1142,2026-02-27,CUST-101,Acme Corporation,West,PROD-014,LED Desk Lamp,Furniture,4.0,34.99,0.05,Cancelled,Credit Card
+ORD-1143,INVALID_DATE_TEXT,CUST-110,Veidt Enterprises,North,PROD-001,Laptop,electronics,1.0,899.99,,Pending,PayPal
+ORD-1144,05/19/2026,CUST-101,acme corporation,East,PROD-015,Bookshelf 5-Tier,Furniture,6.0,119.99,0.25,Cancelled,PayPal
+ORD-1145,2026/04/16,CUST-105,initech llc,South,PROD-006,Notebook Classic,Office Supplies,7.0,5.99,0.15,Pending,PayPal
+ORD-1146,INVALID_DATE_TEXT,CUST-103,Wayne Enterprises,West,PROD-002,Wireless Mouse,Electronics,1.0,25.5,0.2,Cancelled,PayPal
+ORD-1147,04/10/2026,CUST-105,INITECH LLC,North,PROD-007,Gel Pens 10-Pack,office supplies,-4.0,8.5,0.3,Delivered,PayPal
+ORD-1148,,CUST-104,Globex Corp,East,PROD-002,Wireless Mouse,Electronics,2.0,25.5,0.05,Cancelled,PayPal
+ORD-1149,04/12/2026,CUST-109,Soylent Corp,East,PROD-013,Filing Cabinet,Furniture,9.0,89.99,0.3,Cancelled,Cash
+ORD-1005,2026/04/13,CUST-102,STARK INDUSTRIES,East,PROD-009,Paper Shredder,Office Supplies,3.0,79.99,0.1,Cancelled,Cash
+ORD-1027,,CUST-105,Initech LLC,East,PROD-007,Gel Pens 10-Pack,Office Supplies,7.0,8.5,0.2,Cancelled,Bank Transfer
+ORD-1045,2026-03-22,CUST-109,Soylent Corp,South,PROD-015,Bookshelf 5-Tier,Furniture,9.0,119.99,0.3,Delivered,Bank Transfer
